@@ -452,7 +452,11 @@
       .subject-card { padding: 20px 12px; }
       .subject-icon { font-size: 2.5rem; }
     }
-  </style>
+  @media screen and (max-width: 700px) {
+  .header, .header-right { flex-wrap: wrap; gap: 8px; }
+  .header { height: auto; }
+}
+</style>
 </head>
 <body>
 
